@@ -7,7 +7,7 @@ A form cannot be opened if:
 * live forms are pending
 * the form is being edited by another user
 
-Once opened, a tracking version of the form is automatically saved, whose name is like <date>_<user> 
+Once opened, a tracking version of the form is automatically saved, whose name is like `<date>_<user>` 
 
 Clicking on the "Save" button will save and overwrite the sheet's master form.
 
