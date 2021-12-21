@@ -17,5 +17,7 @@ Clicking on the "Export" button will save an uncrypted version of the form to a 
 
 Clicking on the "Preview mode" button will toggle a read-only mode where the form is rendered as shown in data capture. The form can still be navigated by clicking on the tree view. 
 
-Clicking on the "Test" button will open a new tab where the form can be tested as used in data capture. Submitting this form will test data submission to the current sheet but these test data will not be saved.    
+Clicking on the "Test" button will open a new tab where the form can be tested as used in data capture. Submitting this form will test data submission to the current sheet but these test data will not be saved.
+
+Clicking on the "Close" button will ask for a confirmation if there any unsaved changed. A confirmation is also requested before closing the application. 
  
